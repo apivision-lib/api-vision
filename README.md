@@ -15,7 +15,7 @@ A lightweight alternative to Swagger UI that you add as a dependency.
 
 </div>
 
-![API Vision showing the operations of a Spring Boot app](docs/workspace.jpg)
+![API Vision sending a REST, a GraphQL and a SOAP request from one page](docs/demo.gif)
 
 ## Why this dependency
 
