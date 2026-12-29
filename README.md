@@ -9,6 +9,7 @@ A lightweight alternative to Swagger UI that you add as a dependency.
 ![Java](https://img.shields.io/badge/Java-17_|_25-ED8B00?logo=openjdk&logoColor=white)
 ![OpenAPI](https://img.shields.io/badge/OpenAPI-3-6BA539?logo=openapiinitiative&logoColor=white)
 ![License](https://img.shields.io/badge/License-Apache_2.0-2f5fc4)
+[![Maven Central](https://img.shields.io/maven-central/v/io.github.apivision-lib/apivision?label=Maven%20Central&color=c71a36)](https://central.sonatype.com/artifact/io.github.apivision-lib/apivision)
 
 [Why](#why-this-dependency) · [Quick start](#quick-start) · [Switching](#switching-from-swagger-ui) · [Benchmarks](#benchmarks) · [Features](#features)
 
@@ -32,15 +33,7 @@ or who want to work with their APIs and not only read about them.
 
 ## Quick start
 
-API Vision is **not on Maven Central yet**, so install it into your local Maven repository first:
-
-```bash
-git clone https://github.com/apivision-lib/api-vision.git
-cd api-vision
-./gradlew :apivision:publishToMavenLocal :apivision-boot3:publishToMavenLocal
-```
-
-The build needs JDK 25 or newer. Then add the one that matches your app:
+API Vision is on Maven Central. Add the one that matches your app:
 
 | Your application | Artifact | Java |
 |---|---|---|
@@ -51,7 +44,6 @@ The build needs JDK 25 or newer. Then add the one that matches your app:
 
 ```groovy
 repositories {
-    mavenLocal()
     mavenCentral()
 }
 
@@ -172,6 +164,14 @@ show it up front.
 apivision/          the library and its tests
 apivision-boot3/    the same sources built for Spring Boot 3
 docs/               images used by this page
+```
+
+## Build from source
+
+Needs JDK 25 or newer:
+
+```bash
+./gradlew publishToMavenLocal
 ```
 
 ## Releasing
