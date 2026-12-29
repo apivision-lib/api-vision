@@ -1,4 +1,4 @@
-package com.example.apivision;
+package io.github.sanjaysfar.apivision;
 
 import java.net.URI;
 import java.util.Arrays;

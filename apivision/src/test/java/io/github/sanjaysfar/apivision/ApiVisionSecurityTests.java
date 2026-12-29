@@ -1,4 +1,4 @@
-package com.example.apivision;
+package io.github.sanjaysfar.apivision;
 
 import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestBuilders.formLogin;
 import static org.springframework.security.test.web.servlet.request.SecurityMockMvcRequestPostProcessors.httpBasic;

@@ -1,2 +1,2 @@
-com.example.apivision.ApiVisionAutoConfiguration
-com.example.apivision.ApiVisionSecurityAutoConfiguration
+io.github.sanjaysfar.apivision.ApiVisionAutoConfiguration
+io.github.sanjaysfar.apivision.ApiVisionSecurityAutoConfiguration
