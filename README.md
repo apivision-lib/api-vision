@@ -56,8 +56,8 @@ repositories {
 }
 
 dependencies {
-    implementation 'com.example:apivision:0.1.0-SNAPSHOT'          // Spring Boot 4
-    // implementation 'com.example:apivision-boot3:0.1.0-SNAPSHOT' // Spring Boot 3
+    implementation 'io.github.sanjay-s-far:apivision:0.1.0-SNAPSHOT'          // Spring Boot 4
+    // implementation 'io.github.sanjay-s-far:apivision-boot3:0.1.0-SNAPSHOT' // Spring Boot 3
 }
 ```
 
@@ -65,7 +65,7 @@ dependencies {
 
 ```xml
 <dependency>
-    <groupId>com.example</groupId>
+    <groupId>io.github.sanjay-s-far</groupId>
     <artifactId>apivision</artifactId> <!-- apivision-boot3 for Spring Boot 3 -->
     <version>0.1.0-SNAPSHOT</version>
 </dependency>
