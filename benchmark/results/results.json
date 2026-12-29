@@ -1,0 +1,2327 @@
+{
+ "machine": {
+  "cpu": "Apple M5",
+  "cores": 10,
+  "ram_gb": 16,
+  "os": "macOS 27.3.1",
+  "java": "java version \"27.0.1.1\" 2026-11-17"
+ },
+ "settings": {
+  "jvm": "-Xmx512m -XX:+UseG1GC",
+  "startup_runs": 7,
+  "load_runs": 3,
+  "threads": 16,
+  "warmup_s": 10,
+  "measure_s": 15
+ },
+ "apps": {
+  "shipment-manifestation": {
+   "none": {
+    "startup": [
+     {
+      "spring_s": 0.568,
+      "first_response_s": 0.7856775000000198
+     },
+     {
+      "spring_s": 0.536,
+      "first_response_s": 0.7415920410003309
+     },
+     {
+      "spring_s": 0.548,
+      "first_response_s": 0.7520847499999945
+     },
+     {
+      "spring_s": 0.564,
+      "first_response_s": 0.7702215839999553
+     },
+     {
+      "spring_s": 0.625,
+      "first_response_s": 0.855825750000804
+     },
+     {
+      "spring_s": 0.576,
+      "first_response_s": 0.7981988330011518
+     },
+     {
+      "spring_s": 0.584,
+      "first_response_s": 0.811824834001527
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 204.515625,
+       "heap_used_mb": 13.1328125,
+       "metaspace_mb": 33.8056640625,
+       "classes": 8207
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 206.125,
+       "heap_used_mb": 12.8271484375,
+       "metaspace_mb": 33.8056640625,
+       "classes": 8207
+      },
+      "load": {
+       "requests": 683250,
+       "errors": 0,
+       "rps": 45550.0,
+       "p50": 0.313,
+       "p95": 0.556,
+       "p99": 1.012,
+       "peak_rss_mb": 286.828125
+      },
+      "after_load": {
+       "rss_mb": 238.21875,
+       "heap_used_mb": 14.5927734375,
+       "metaspace_mb": 37.15625,
+       "classes": 8617
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 197.6875,
+       "heap_used_mb": 12.6728515625,
+       "metaspace_mb": 33.78515625,
+       "classes": 8210
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 194.984375,
+       "heap_used_mb": 12.5712890625,
+       "metaspace_mb": 33.78515625,
+       "classes": 8210
+      },
+      "load": {
+       "requests": 625265,
+       "errors": 0,
+       "rps": 41684.3,
+       "p50": 0.339,
+       "p95": 0.633,
+       "p99": 1.2,
+       "peak_rss_mb": 248.3125
+      },
+      "after_load": {
+       "rss_mb": 225.03125,
+       "heap_used_mb": 14.5546875,
+       "metaspace_mb": 37.1220703125,
+       "classes": 8641
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 209.109375,
+       "heap_used_mb": 13.0693359375,
+       "metaspace_mb": 33.8095703125,
+       "classes": 8209
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 206.71875,
+       "heap_used_mb": 12.80078125,
+       "metaspace_mb": 33.8095703125,
+       "classes": 8209
+      },
+      "load": {
+       "requests": 640046,
+       "errors": 0,
+       "rps": 42669.7,
+       "p50": 0.33,
+       "p95": 0.633,
+       "p99": 1.183,
+       "peak_rss_mb": 283.8125
+      },
+      "after_load": {
+       "rss_mb": 279.421875,
+       "heap_used_mb": 14.5732421875,
+       "metaspace_mb": 37.197265625,
+       "classes": 8659
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 21.989192,
+     "jre_mb": 54.050951,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   },
+   "swagger": {
+    "startup": [
+     {
+      "spring_s": 0.677,
+      "first_response_s": 0.8931345000000874
+     },
+     {
+      "spring_s": 0.677,
+      "first_response_s": 0.8924058749998949
+     },
+     {
+      "spring_s": 0.666,
+      "first_response_s": 0.8763756669995928
+     },
+     {
+      "spring_s": 0.668,
+      "first_response_s": 0.8715365000007296
+     },
+     {
+      "spring_s": 0.731,
+      "first_response_s": 0.9575663750001695
+     },
+     {
+      "spring_s": 0.743,
+      "first_response_s": 0.9703674160009541
+     },
+     {
+      "spring_s": 0.741,
+      "first_response_s": 0.9683686250009487
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 232.28125,
+       "heap_used_mb": 14.833984375,
+       "metaspace_mb": 37.591796875,
+       "classes": 8884
+      },
+      "docs": {
+       "server_ms": 107.92608299925632,
+       "bytes": 2285722,
+       "requests": 8,
+       "first_spec_ms": 81.59091599918611
+      },
+      "after_docs": {
+       "rss_mb": 233.78125,
+       "heap_used_mb": 16.181640625,
+       "metaspace_mb": 39.779296875,
+       "classes": 9356
+      },
+      "load": {
+       "requests": 689171,
+       "errors": 0,
+       "rps": 45944.7,
+       "p50": 0.309,
+       "p95": 0.567,
+       "p99": 1.114,
+       "peak_rss_mb": 285.8125
+      },
+      "after_load": {
+       "rss_mb": 262.0,
+       "heap_used_mb": 17.921875,
+       "metaspace_mb": 42.46484375,
+       "classes": 9630
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 206.390625,
+       "heap_used_mb": 14.66796875,
+       "metaspace_mb": 37.5908203125,
+       "classes": 8881
+      },
+      "docs": {
+       "server_ms": 104.41245699985302,
+       "bytes": 2285722,
+       "requests": 8,
+       "first_spec_ms": 77.93958399997791
+      },
+      "after_docs": {
+       "rss_mb": 207.46875,
+       "heap_used_mb": 16.1171875,
+       "metaspace_mb": 39.7685546875,
+       "classes": 9356
+      },
+      "load": {
+       "requests": 617675,
+       "errors": 0,
+       "rps": 41178.3,
+       "p50": 0.341,
+       "p95": 0.646,
+       "p99": 1.245,
+       "peak_rss_mb": 255.84375
+      },
+      "after_load": {
+       "rss_mb": 183.46875,
+       "heap_used_mb": 17.880859375,
+       "metaspace_mb": 42.4248046875,
+       "classes": 9597
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 224.859375,
+       "heap_used_mb": 15.13671875,
+       "metaspace_mb": 37.5947265625,
+       "classes": 8878
+      },
+      "docs": {
+       "server_ms": 109.23828999875695,
+       "bytes": 2285722,
+       "requests": 8,
+       "first_spec_ms": 83.01350000147067
+      },
+      "after_docs": {
+       "rss_mb": 230.875,
+       "heap_used_mb": 16.27734375,
+       "metaspace_mb": 39.771484375,
+       "classes": 9355
+      },
+      "load": {
+       "requests": 670275,
+       "errors": 0,
+       "rps": 44685.0,
+       "p50": 0.314,
+       "p95": 0.612,
+       "p99": 1.125,
+       "peak_rss_mb": 334.59375
+      },
+      "after_load": {
+       "rss_mb": 315.75,
+       "heap_used_mb": 17.9306640625,
+       "metaspace_mb": 42.4365234375,
+       "classes": 9611
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 25.88565,
+     "jre_mb": 54.050951,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   },
+   "apivision": {
+    "startup": [
+     {
+      "spring_s": 0.683,
+      "first_response_s": 0.9102419999999256
+     },
+     {
+      "spring_s": 0.637,
+      "first_response_s": 0.8479733750009473
+     },
+     {
+      "spring_s": 0.638,
+      "first_response_s": 0.8520459589999518
+     },
+     {
+      "spring_s": 0.66,
+      "first_response_s": 0.8708623749989783
+     },
+     {
+      "spring_s": 0.704,
+      "first_response_s": 0.9448423339999863
+     },
+     {
+      "spring_s": 0.721,
+      "first_response_s": 0.9607540000015433
+     },
+     {
+      "spring_s": 0.699,
+      "first_response_s": 0.9403947499995411
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 211.875,
+       "heap_used_mb": 14.232421875,
+       "metaspace_mb": 37.1923828125,
+       "classes": 8815
+      },
+      "docs": {
+       "server_ms": 105.42691500086221,
+       "bytes": 105993,
+       "requests": 11,
+       "first_spec_ms": 89.38666699941678
+      },
+      "after_docs": {
+       "rss_mb": 214.828125,
+       "heap_used_mb": 15.796875,
+       "metaspace_mb": 39.6494140625,
+       "classes": 9334
+      },
+      "load": {
+       "requests": 653464,
+       "errors": 0,
+       "rps": 43564.3,
+       "p50": 0.316,
+       "p95": 0.621,
+       "p99": 1.206,
+       "peak_rss_mb": 264.890625
+      },
+      "after_load": {
+       "rss_mb": 201.1875,
+       "heap_used_mb": 17.6162109375,
+       "metaspace_mb": 42.31640625,
+       "classes": 9608
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 215.265625,
+       "heap_used_mb": 14.24609375,
+       "metaspace_mb": 37.19140625,
+       "classes": 8810
+      },
+      "docs": {
+       "server_ms": 103.95662400151195,
+       "bytes": 105993,
+       "requests": 11,
+       "first_spec_ms": 87.86712500113936
+      },
+      "after_docs": {
+       "rss_mb": 217.859375,
+       "heap_used_mb": 15.7998046875,
+       "metaspace_mb": 39.62890625,
+       "classes": 9325
+      },
+      "load": {
+       "requests": 644167,
+       "errors": 0,
+       "rps": 42944.5,
+       "p50": 0.32,
+       "p95": 0.651,
+       "p99": 1.257,
+       "peak_rss_mb": 254.390625
+      },
+      "after_load": {
+       "rss_mb": 193.0,
+       "heap_used_mb": 17.541015625,
+       "metaspace_mb": 42.28515625,
+       "classes": 9562
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 223.671875,
+       "heap_used_mb": 14.408203125,
+       "metaspace_mb": 37.2119140625,
+       "classes": 8807
+      },
+      "docs": {
+       "server_ms": 106.98949900688604,
+       "bytes": 105993,
+       "requests": 11,
+       "first_spec_ms": 88.31475000079081
+      },
+      "after_docs": {
+       "rss_mb": 223.875,
+       "heap_used_mb": 15.7587890625,
+       "metaspace_mb": 39.662109375,
+       "classes": 9325
+      },
+      "load": {
+       "requests": 646794,
+       "errors": 0,
+       "rps": 43119.6,
+       "p50": 0.326,
+       "p95": 0.628,
+       "p99": 1.136,
+       "peak_rss_mb": 276.28125
+      },
+      "after_load": {
+       "rss_mb": 276.265625,
+       "heap_used_mb": 17.4423828125,
+       "metaspace_mb": 42.345703125,
+       "classes": 9596
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 24.571845,
+     "jre_mb": 54.050951,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   }
+  },
+  "order-processor": {
+   "none": {
+    "startup": [
+     {
+      "spring_s": 0.923,
+      "first_response_s": 1.1526017079995654
+     },
+     {
+      "spring_s": 0.834,
+      "first_response_s": 1.053620583999873
+     },
+     {
+      "spring_s": 0.858,
+      "first_response_s": 1.0688012500013429
+     },
+     {
+      "spring_s": 0.879,
+      "first_response_s": 1.1034682499994233
+     },
+     {
+      "spring_s": 1.001,
+      "first_response_s": 1.2511947090006288
+     },
+     {
+      "spring_s": 0.94,
+      "first_response_s": 1.1888329170014913
+     },
+     {
+      "spring_s": 0.956,
+      "first_response_s": 1.1919027080002706
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 212.09375,
+       "heap_used_mb": 13.89453125,
+       "metaspace_mb": 36.013671875,
+       "classes": 8827
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 212.265625,
+       "heap_used_mb": 13.6875,
+       "metaspace_mb": 36.013671875,
+       "classes": 8827
+      },
+      "load": {
+       "requests": 607504,
+       "errors": 0,
+       "rps": 40500.3,
+       "p50": 0.345,
+       "p95": 0.649,
+       "p99": 1.236,
+       "peak_rss_mb": 279.015625
+      },
+      "after_load": {
+       "rss_mb": 228.890625,
+       "heap_used_mb": 15.6689453125,
+       "metaspace_mb": 38.5302734375,
+       "classes": 9037
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 232.140625,
+       "heap_used_mb": 13.8818359375,
+       "metaspace_mb": 36.0,
+       "classes": 8831
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 228.34375,
+       "heap_used_mb": 13.6689453125,
+       "metaspace_mb": 36.0,
+       "classes": 8831
+      },
+      "load": {
+       "requests": 587369,
+       "errors": 0,
+       "rps": 39157.9,
+       "p50": 0.363,
+       "p95": 0.665,
+       "p99": 1.299,
+       "peak_rss_mb": 291.5625
+      },
+      "after_load": {
+       "rss_mb": 206.703125,
+       "heap_used_mb": 15.5712890625,
+       "metaspace_mb": 38.513671875,
+       "classes": 9063
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 209.609375,
+       "heap_used_mb": 13.7421875,
+       "metaspace_mb": 36.0146484375,
+       "classes": 8830
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 206.765625,
+       "heap_used_mb": 13.6611328125,
+       "metaspace_mb": 36.0146484375,
+       "classes": 8830
+      },
+      "load": {
+       "requests": 602865,
+       "errors": 0,
+       "rps": 40191.0,
+       "p50": 0.363,
+       "p95": 0.624,
+       "p99": 1.092,
+       "peak_rss_mb": 231.703125
+      },
+      "after_load": {
+       "rss_mb": 231.703125,
+       "heap_used_mb": 15.53515625,
+       "metaspace_mb": 38.5546875,
+       "classes": 9077
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 25.994946,
+     "jre_mb": 54.050951,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   },
+   "swagger": {
+    "startup": [
+     {
+      "spring_s": 1.019,
+      "first_response_s": 1.2465832910002064
+     },
+     {
+      "spring_s": 0.985,
+      "first_response_s": 1.1992625410002802
+     },
+     {
+      "spring_s": 1.0,
+      "first_response_s": 1.2101483339993138
+     },
+     {
+      "spring_s": 0.986,
+      "first_response_s": 1.19974691599964
+     },
+     {
+      "spring_s": 1.065,
+      "first_response_s": 1.3025069579998672
+     },
+     {
+      "spring_s": 1.08,
+      "first_response_s": 1.3210111670014157
+     },
+     {
+      "spring_s": 1.159,
+      "first_response_s": 1.3977562919990305
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 245.765625,
+       "heap_used_mb": 16.2802734375,
+       "metaspace_mb": 39.970703125,
+       "classes": 9520
+      },
+      "docs": {
+       "server_ms": 101.97245800009114,
+       "bytes": 2283415,
+       "requests": 8,
+       "first_spec_ms": 78.90016599958471
+      },
+      "after_docs": {
+       "rss_mb": 244.0625,
+       "heap_used_mb": 17.5048828125,
+       "metaspace_mb": 42.63671875,
+       "classes": 10087
+      },
+      "load": {
+       "requests": 613073,
+       "errors": 0,
+       "rps": 40871.5,
+       "p50": 0.344,
+       "p95": 0.637,
+       "p99": 1.229,
+       "peak_rss_mb": 332.78125
+      },
+      "after_load": {
+       "rss_mb": 215.0625,
+       "heap_used_mb": 19.0927734375,
+       "metaspace_mb": 44.3271484375,
+       "classes": 10143
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 239.703125,
+       "heap_used_mb": 16.2255859375,
+       "metaspace_mb": 39.98046875,
+       "classes": 9517
+      },
+      "docs": {
+       "server_ms": 103.5573339995608,
+       "bytes": 2283415,
+       "requests": 8,
+       "first_spec_ms": 78.35024999985762
+      },
+      "after_docs": {
+       "rss_mb": 244.25,
+       "heap_used_mb": 17.4833984375,
+       "metaspace_mb": 42.625,
+       "classes": 10085
+      },
+      "load": {
+       "requests": 554113,
+       "errors": 0,
+       "rps": 36940.9,
+       "p50": 0.38,
+       "p95": 0.722,
+       "p99": 1.348,
+       "peak_rss_mb": 301.6875
+      },
+      "after_load": {
+       "rss_mb": 259.296875,
+       "heap_used_mb": 19.0458984375,
+       "metaspace_mb": 44.326171875,
+       "classes": 10143
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 242.40625,
+       "heap_used_mb": 16.255859375,
+       "metaspace_mb": 39.978515625,
+       "classes": 9520
+      },
+      "docs": {
+       "server_ms": 101.95416900023702,
+       "bytes": 2283415,
+       "requests": 8,
+       "first_spec_ms": 76.56637499894714
+      },
+      "after_docs": {
+       "rss_mb": 245.046875,
+       "heap_used_mb": 17.5341796875,
+       "metaspace_mb": 42.638671875,
+       "classes": 10087
+      },
+      "load": {
+       "requests": 581542,
+       "errors": 0,
+       "rps": 38769.5,
+       "p50": 0.368,
+       "p95": 0.652,
+       "p99": 1.269,
+       "peak_rss_mb": 344.921875
+      },
+      "after_load": {
+       "rss_mb": 188.96875,
+       "heap_used_mb": 19.1318359375,
+       "metaspace_mb": 44.341796875,
+       "classes": 10144
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 29.891521,
+     "jre_mb": 54.050951,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   },
+   "apivision": {
+    "startup": [
+     {
+      "spring_s": 0.997,
+      "first_response_s": 1.2269847910010867
+     },
+     {
+      "spring_s": 0.955,
+      "first_response_s": 1.16364754100141
+     },
+     {
+      "spring_s": 0.965,
+      "first_response_s": 1.1737583340000128
+     },
+     {
+      "spring_s": 0.969,
+      "first_response_s": 1.1749960420002026
+     },
+     {
+      "spring_s": 1.055,
+      "first_response_s": 1.3005812079991301
+     },
+     {
+      "spring_s": 1.036,
+      "first_response_s": 1.275685832999443
+     },
+     {
+      "spring_s": 1.036,
+      "first_response_s": 1.2712052500010032
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 237.75,
+       "heap_used_mb": 15.955078125,
+       "metaspace_mb": 39.759765625,
+       "classes": 9486
+      },
+      "docs": {
+       "server_ms": 102.24258300149813,
+       "bytes": 103678,
+       "requests": 11,
+       "first_spec_ms": 86.35949999916193
+      },
+      "after_docs": {
+       "rss_mb": 240.0625,
+       "heap_used_mb": 17.2958984375,
+       "metaspace_mb": 42.7080078125,
+       "classes": 10110
+      },
+      "load": {
+       "requests": 603608,
+       "errors": 0,
+       "rps": 40240.5,
+       "p50": 0.346,
+       "p95": 0.671,
+       "p99": 1.259,
+       "peak_rss_mb": 309.53125
+      },
+      "after_load": {
+       "rss_mb": 227.234375,
+       "heap_used_mb": 18.7578125,
+       "metaspace_mb": 44.427734375,
+       "classes": 10165
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 239.890625,
+       "heap_used_mb": 15.4970703125,
+       "metaspace_mb": 39.75390625,
+       "classes": 9480
+      },
+      "docs": {
+       "server_ms": 106.61670899753517,
+       "bytes": 103678,
+       "requests": 11,
+       "first_spec_ms": 89.6617079997668
+      },
+      "after_docs": {
+       "rss_mb": 244.5,
+       "heap_used_mb": 17.13671875,
+       "metaspace_mb": 42.716796875,
+       "classes": 10107
+      },
+      "load": {
+       "requests": 617962,
+       "errors": 0,
+       "rps": 41197.5,
+       "p50": 0.347,
+       "p95": 0.62,
+       "p99": 1.227,
+       "peak_rss_mb": 286.03125
+      },
+      "after_load": {
+       "rss_mb": 286.03125,
+       "heap_used_mb": 18.7529296875,
+       "metaspace_mb": 44.4501953125,
+       "classes": 10174
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 237.171875,
+       "heap_used_mb": 15.93359375,
+       "metaspace_mb": 39.7353515625,
+       "classes": 9477
+      },
+      "docs": {
+       "server_ms": 101.64483400149038,
+       "bytes": 103678,
+       "requests": 11,
+       "first_spec_ms": 86.33254199958174
+      },
+      "after_docs": {
+       "rss_mb": 241.59375,
+       "heap_used_mb": 17.2421875,
+       "metaspace_mb": 42.6708984375,
+       "classes": 10101
+      },
+      "load": {
+       "requests": 640619,
+       "errors": 0,
+       "rps": 42707.9,
+       "p50": 0.337,
+       "p95": 0.58,
+       "p99": 1.165,
+       "peak_rss_mb": 317.328125
+      },
+      "after_load": {
+       "rss_mb": 310.296875,
+       "heap_used_mb": 18.7314453125,
+       "metaspace_mb": 44.4140625,
+       "classes": 10179
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 28.5772,
+     "jre_mb": 54.050951,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   }
+  },
+  "event-file-exporter": {
+   "none": {
+    "startup": [
+     {
+      "spring_s": 1.06,
+      "first_response_s": 1.2963342080001894
+     },
+     {
+      "spring_s": 0.99,
+      "first_response_s": 1.2065898339988053
+     },
+     {
+      "spring_s": 1.0,
+      "first_response_s": 1.2110014999998384
+     },
+     {
+      "spring_s": 1.04,
+      "first_response_s": 1.2624188749996392
+     },
+     {
+      "spring_s": 1.102,
+      "first_response_s": 1.3503256249987317
+     },
+     {
+      "spring_s": 1.05,
+      "first_response_s": 1.372240917000454
+     },
+     {
+      "spring_s": 1.09,
+      "first_response_s": 1.3383749580007134
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 246.484375,
+       "heap_used_mb": 14.912109375,
+       "metaspace_mb": 40.28125,
+       "classes": 9694
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 243.90625,
+       "heap_used_mb": 14.64453125,
+       "metaspace_mb": 40.28125,
+       "classes": 9694
+      },
+      "load": {
+       "requests": 476486,
+       "errors": 0,
+       "rps": 31765.7,
+       "p50": 0.436,
+       "p95": 0.881,
+       "p99": 1.61,
+       "peak_rss_mb": 359.40625
+      },
+      "after_load": {
+       "rss_mb": 353.75,
+       "heap_used_mb": 17.2138671875,
+       "metaspace_mb": 46.7734375,
+       "classes": 11032
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 239.359375,
+       "heap_used_mb": 15.0078125,
+       "metaspace_mb": 40.2822265625,
+       "classes": 9691
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 236.453125,
+       "heap_used_mb": 14.6884765625,
+       "metaspace_mb": 40.2822265625,
+       "classes": 9691
+      },
+      "load": {
+       "requests": 438924,
+       "errors": 0,
+       "rps": 29261.6,
+       "p50": 0.484,
+       "p95": 0.932,
+       "p99": 1.506,
+       "peak_rss_mb": 352.28125
+      },
+      "after_load": {
+       "rss_mb": 346.78125,
+       "heap_used_mb": 17.2099609375,
+       "metaspace_mb": 46.9169921875,
+       "classes": 11118
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 241.0,
+       "heap_used_mb": 14.841796875,
+       "metaspace_mb": 40.2763671875,
+       "classes": 9689
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 238.53125,
+       "heap_used_mb": 14.5576171875,
+       "metaspace_mb": 40.2763671875,
+       "classes": 9689
+      },
+      "load": {
+       "requests": 460148,
+       "errors": 0,
+       "rps": 30676.5,
+       "p50": 0.446,
+       "p95": 0.942,
+       "p99": 1.629,
+       "peak_rss_mb": 358.078125
+      },
+      "after_load": {
+       "rss_mb": 358.140625,
+       "heap_used_mb": 17.0810546875,
+       "metaspace_mb": 46.890625,
+       "classes": 11105
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 31.067204,
+     "jre_mb": 54.050951,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   },
+   "swagger": {
+    "startup": [
+     {
+      "spring_s": 1.2,
+      "first_response_s": 1.4407834169996931
+     },
+     {
+      "spring_s": 1.111,
+      "first_response_s": 1.3465036670004338
+     },
+     {
+      "spring_s": 1.141,
+      "first_response_s": 1.365251791999981
+     },
+     {
+      "spring_s": 1.121,
+      "first_response_s": 1.340065208998567
+     },
+     {
+      "spring_s": 1.259,
+      "first_response_s": 1.5030898749992048
+     },
+     {
+      "spring_s": 1.243,
+      "first_response_s": 1.4894493330011755
+     },
+     {
+      "spring_s": 1.228,
+      "first_response_s": 1.4703318329993635
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 278.1875,
+       "heap_used_mb": 17.4580078125,
+       "metaspace_mb": 46.8671875,
+       "classes": 11055
+      },
+      "docs": {
+       "server_ms": 51.32312499699765,
+       "bytes": 2281751,
+       "requests": 8,
+       "first_spec_ms": 26.094541999555076
+      },
+      "after_docs": {
+       "rss_mb": 277.8125,
+       "heap_used_mb": 17.9443359375,
+       "metaspace_mb": 48.15234375,
+       "classes": 11339
+      },
+      "load": {
+       "requests": 469343,
+       "errors": 0,
+       "rps": 31289.5,
+       "p50": 0.441,
+       "p95": 0.926,
+       "p99": 1.56,
+       "peak_rss_mb": 340.71875
+      },
+      "after_load": {
+       "rss_mb": 300.78125,
+       "heap_used_mb": 20.3603515625,
+       "metaspace_mb": 53.865234375,
+       "classes": 12452
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 276.96875,
+       "heap_used_mb": 17.4189453125,
+       "metaspace_mb": 46.869140625,
+       "classes": 11058
+      },
+      "docs": {
+       "server_ms": 49.862168001709506,
+       "bytes": 2281751,
+       "requests": 8,
+       "first_spec_ms": 24.932125001214445
+      },
+      "after_docs": {
+       "rss_mb": 275.578125,
+       "heap_used_mb": 17.8876953125,
+       "metaspace_mb": 48.1611328125,
+       "classes": 11342
+      },
+      "load": {
+       "requests": 406795,
+       "errors": 0,
+       "rps": 27119.7,
+       "p50": 0.489,
+       "p95": 1.102,
+       "p99": 2.082,
+       "peak_rss_mb": 356.875
+      },
+      "after_load": {
+       "rss_mb": 298.328125,
+       "heap_used_mb": 20.3505859375,
+       "metaspace_mb": 54.16015625,
+       "classes": 12651
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 235.875,
+       "heap_used_mb": 17.318359375,
+       "metaspace_mb": 46.8583984375,
+       "classes": 11050
+      },
+      "docs": {
+       "server_ms": 49.14500099766883,
+       "bytes": 2281751,
+       "requests": 8,
+       "first_spec_ms": 26.174916998570552
+      },
+      "after_docs": {
+       "rss_mb": 237.203125,
+       "heap_used_mb": 17.8310546875,
+       "metaspace_mb": 48.140625,
+       "classes": 11334
+      },
+      "load": {
+       "requests": 467592,
+       "errors": 0,
+       "rps": 31172.8,
+       "p50": 0.451,
+       "p95": 0.887,
+       "p99": 1.547,
+       "peak_rss_mb": 408.234375
+      },
+      "after_load": {
+       "rss_mb": 403.4375,
+       "heap_used_mb": 20.365234375,
+       "metaspace_mb": 54.2294921875,
+       "classes": 12706
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 36.637898,
+     "jre_mb": 54.050951,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   },
+   "apivision": {
+    "startup": [
+     {
+      "spring_s": 1.183,
+      "first_response_s": 1.420617708001373
+     },
+     {
+      "spring_s": 1.106,
+      "first_response_s": 1.3297049579996383
+     },
+     {
+      "spring_s": 1.099,
+      "first_response_s": 1.3116762919999019
+     },
+     {
+      "spring_s": 1.111,
+      "first_response_s": 1.3285455829991406
+     },
+     {
+      "spring_s": 1.286,
+      "first_response_s": 1.5324582079992979
+     },
+     {
+      "spring_s": 1.221,
+      "first_response_s": 1.4808493750006164
+     },
+     {
+      "spring_s": 1.213,
+      "first_response_s": 1.4549086669994722
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 246.296875,
+       "heap_used_mb": 17.0712890625,
+       "metaspace_mb": 46.4609375,
+       "classes": 10999
+      },
+      "docs": {
+       "server_ms": 46.38683399753063,
+       "bytes": 102043,
+       "requests": 11,
+       "first_spec_ms": 30.565125000066473
+      },
+      "after_docs": {
+       "rss_mb": 245.671875,
+       "heap_used_mb": 17.6484375,
+       "metaspace_mb": 48.0400390625,
+       "classes": 11330
+      },
+      "load": {
+       "requests": 447579,
+       "errors": 0,
+       "rps": 29838.6,
+       "p50": 0.464,
+       "p95": 0.974,
+       "p99": 1.647,
+       "peak_rss_mb": 365.984375
+      },
+      "after_load": {
+       "rss_mb": 326.03125,
+       "heap_used_mb": 20.0634765625,
+       "metaspace_mb": 53.8603515625,
+       "classes": 12547
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 270.125,
+       "heap_used_mb": 17.115234375,
+       "metaspace_mb": 46.484375,
+       "classes": 11002
+      },
+      "docs": {
+       "server_ms": 51.316373001100146,
+       "bytes": 102043,
+       "requests": 11,
+       "first_spec_ms": 30.926875000659493
+      },
+      "after_docs": {
+       "rss_mb": 270.203125,
+       "heap_used_mb": 17.6572265625,
+       "metaspace_mb": 48.0478515625,
+       "classes": 11334
+      },
+      "load": {
+       "requests": 444639,
+       "errors": 0,
+       "rps": 29642.6,
+       "p50": 0.461,
+       "p95": 0.988,
+       "p99": 1.701,
+       "peak_rss_mb": 355.921875
+      },
+      "after_load": {
+       "rss_mb": 314.5625,
+       "heap_used_mb": 20.1533203125,
+       "metaspace_mb": 53.8994140625,
+       "classes": 12572
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 220.53125,
+       "heap_used_mb": 17.015625,
+       "metaspace_mb": 46.4521484375,
+       "classes": 11001
+      },
+      "docs": {
+       "server_ms": 91.20758200151613,
+       "bytes": 102043,
+       "requests": 11,
+       "first_spec_ms": 60.35616699955426
+      },
+      "after_docs": {
+       "rss_mb": 176.515625,
+       "heap_used_mb": 17.634765625,
+       "metaspace_mb": 48.033203125,
+       "classes": 11332
+      },
+      "load": {
+       "requests": 463406,
+       "errors": 0,
+       "rps": 30893.7,
+       "p50": 0.459,
+       "p95": 0.908,
+       "p99": 1.551,
+       "peak_rss_mb": 351.546875
+      },
+      "after_load": {
+       "rss_mb": 351.59375,
+       "heap_used_mb": 20.0693359375,
+       "metaspace_mb": 53.9541015625,
+       "classes": 12634
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 35.323575,
+     "jre_mb": 54.050951,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   }
+  },
+  "zip-operator-export": {
+   "none": {
+    "startup": [
+     {
+      "spring_s": 0.691,
+      "first_response_s": 0.8963140830001066
+     },
+     {
+      "spring_s": 0.638,
+      "first_response_s": 0.8386333749986079
+     },
+     {
+      "spring_s": 0.65,
+      "first_response_s": 0.8357489999998506
+     },
+     {
+      "spring_s": 0.828,
+      "first_response_s": 1.0423097500006406
+     },
+     {
+      "spring_s": 0.703,
+      "first_response_s": 0.9120233749999898
+     },
+     {
+      "spring_s": 0.747,
+      "first_response_s": 0.9573987500007206
+     },
+     {
+      "spring_s": 0.721,
+      "first_response_s": 0.9254957499997545
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 194.890625,
+       "heap_used_mb": 13.1767578125,
+       "metaspace_mb": 36.982421875,
+       "classes": 8851
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 190.96875,
+       "heap_used_mb": 13.0439453125,
+       "metaspace_mb": 36.982421875,
+       "classes": 8851
+      },
+      "load": {
+       "requests": 410194,
+       "errors": 0,
+       "rps": 27346.3,
+       "p50": 0.497,
+       "p95": 1.08,
+       "p99": 1.826,
+       "peak_rss_mb": 342.953125
+      },
+      "after_load": {
+       "rss_mb": 308.578125,
+       "heap_used_mb": 15.5830078125,
+       "metaspace_mb": 43.921875,
+       "classes": 10378
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 209.6875,
+       "heap_used_mb": 13.263671875,
+       "metaspace_mb": 36.9775390625,
+       "classes": 8851
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 205.84375,
+       "heap_used_mb": 13.1298828125,
+       "metaspace_mb": 36.9775390625,
+       "classes": 8851
+      },
+      "load": {
+       "requests": 455377,
+       "errors": 0,
+       "rps": 30358.5,
+       "p50": 0.461,
+       "p95": 0.917,
+       "p99": 1.525,
+       "peak_rss_mb": 396.671875
+      },
+      "after_load": {
+       "rss_mb": 374.015625,
+       "heap_used_mb": 15.5908203125,
+       "metaspace_mb": 43.89453125,
+       "classes": 10346
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 198.078125,
+       "heap_used_mb": 13.2939453125,
+       "metaspace_mb": 36.9873046875,
+       "classes": 8848
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 198.109375,
+       "heap_used_mb": 13.162109375,
+       "metaspace_mb": 36.9873046875,
+       "classes": 8848
+      },
+      "load": {
+       "requests": 491442,
+       "errors": 0,
+       "rps": 32762.8,
+       "p50": 0.42,
+       "p95": 0.876,
+       "p99": 1.464,
+       "peak_rss_mb": 362.359375
+      },
+      "after_load": {
+       "rss_mb": 362.328125,
+       "heap_used_mb": 15.6484375,
+       "metaspace_mb": 44.189453125,
+       "classes": 10536
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 27.058398,
+     "jre_mb": 54.050951,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   },
+   "swagger": {
+    "startup": [
+     {
+      "spring_s": 0.852,
+      "first_response_s": 1.0630412079990492
+     },
+     {
+      "spring_s": 0.802,
+      "first_response_s": 0.9906491250003455
+     },
+     {
+      "spring_s": 0.787,
+      "first_response_s": 0.9755123750001076
+     },
+     {
+      "spring_s": 0.906,
+      "first_response_s": 1.1410623339997983
+     },
+     {
+      "spring_s": 0.879,
+      "first_response_s": 1.1058044159999554
+     },
+     {
+      "spring_s": 0.879,
+      "first_response_s": 1.0978254580004432
+     },
+     {
+      "spring_s": 0.888,
+      "first_response_s": 1.101916457999323
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 247.75,
+       "heap_used_mb": 15.9990234375,
+       "metaspace_mb": 43.4677734375,
+       "classes": 10212
+      },
+      "docs": {
+       "server_ms": 60.462540001026355,
+       "bytes": 2281751,
+       "requests": 8,
+       "first_spec_ms": 27.273207999314764
+      },
+      "after_docs": {
+       "rss_mb": 247.21875,
+       "heap_used_mb": 16.6357421875,
+       "metaspace_mb": 45.2138671875,
+       "classes": 10594
+      },
+      "load": {
+       "requests": 450271,
+       "errors": 0,
+       "rps": 30018.1,
+       "p50": 0.455,
+       "p95": 0.955,
+       "p99": 1.681,
+       "peak_rss_mb": 400.46875
+      },
+      "after_load": {
+       "rss_mb": 302.765625,
+       "heap_used_mb": 19.083984375,
+       "metaspace_mb": 50.662109375,
+       "classes": 11604
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 262.015625,
+       "heap_used_mb": 16.099609375,
+       "metaspace_mb": 43.423828125,
+       "classes": 10211
+      },
+      "docs": {
+       "server_ms": 65.79766499817197,
+       "bytes": 2281751,
+       "requests": 8,
+       "first_spec_ms": 30.698374999701628
+      },
+      "after_docs": {
+       "rss_mb": 260.984375,
+       "heap_used_mb": 16.669921875,
+       "metaspace_mb": 45.171875,
+       "classes": 10592
+      },
+      "load": {
+       "requests": 459450,
+       "errors": 0,
+       "rps": 30630.0,
+       "p50": 0.448,
+       "p95": 0.94,
+       "p99": 1.609,
+       "peak_rss_mb": 396.84375
+      },
+      "after_load": {
+       "rss_mb": 386.328125,
+       "heap_used_mb": 19.0908203125,
+       "metaspace_mb": 51.103515625,
+       "classes": 11911
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 258.734375,
+       "heap_used_mb": 15.9833984375,
+       "metaspace_mb": 43.439453125,
+       "classes": 10213
+      },
+      "docs": {
+       "server_ms": 58.35408399980224,
+       "bytes": 2281751,
+       "requests": 8,
+       "first_spec_ms": 24.917124999774387
+      },
+      "after_docs": {
+       "rss_mb": 258.296875,
+       "heap_used_mb": 16.5576171875,
+       "metaspace_mb": 45.1884765625,
+       "classes": 10592
+      },
+      "load": {
+       "requests": 487175,
+       "errors": 0,
+       "rps": 32478.3,
+       "p50": 0.43,
+       "p95": 0.872,
+       "p99": 1.461,
+       "peak_rss_mb": 389.78125
+      },
+      "after_load": {
+       "rss_mb": 389.78125,
+       "heap_used_mb": 18.97265625,
+       "metaspace_mb": 51.0947265625,
+       "classes": 11901
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 32.628921,
+     "jre_mb": 54.050951,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   },
+   "apivision": {
+    "startup": [
+     {
+      "spring_s": 0.828,
+      "first_response_s": 1.0459807499992166
+     },
+     {
+      "spring_s": 0.782,
+      "first_response_s": 0.9807823749997624
+     },
+     {
+      "spring_s": 0.762,
+      "first_response_s": 0.9507699169989792
+     },
+     {
+      "spring_s": 0.992,
+      "first_response_s": 1.2355472089984687
+     },
+     {
+      "spring_s": 0.855,
+      "first_response_s": 1.070713999999498
+     },
+     {
+      "spring_s": 0.865,
+      "first_response_s": 1.0876028339989716
+     },
+     {
+      "spring_s": 0.866,
+      "first_response_s": 1.1094494580011087
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 248.4375,
+       "heap_used_mb": 15.6982421875,
+       "metaspace_mb": 42.904296875,
+       "classes": 10125
+      },
+      "docs": {
+       "server_ms": 54.46733399730874,
+       "bytes": 102044,
+       "requests": 11,
+       "first_spec_ms": 33.96391599926574
+      },
+      "after_docs": {
+       "rss_mb": 245.234375,
+       "heap_used_mb": 16.3212890625,
+       "metaspace_mb": 44.779296875,
+       "classes": 10516
+      },
+      "load": {
+       "requests": 442650,
+       "errors": 0,
+       "rps": 29510.0,
+       "p50": 0.457,
+       "p95": 0.977,
+       "p99": 1.721,
+       "peak_rss_mb": 362.6875
+      },
+      "after_load": {
+       "rss_mb": 344.890625,
+       "heap_used_mb": 18.7900390625,
+       "metaspace_mb": 50.83203125,
+       "classes": 11889
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 259.5,
+       "heap_used_mb": 15.6640625,
+       "metaspace_mb": 42.912109375,
+       "classes": 10130
+      },
+      "docs": {
+       "server_ms": 57.95670900079131,
+       "bytes": 102044,
+       "requests": 11,
+       "first_spec_ms": 35.11591700043937
+      },
+      "after_docs": {
+       "rss_mb": 262.890625,
+       "heap_used_mb": 16.2626953125,
+       "metaspace_mb": 44.7724609375,
+       "classes": 10521
+      },
+      "load": {
+       "requests": 456274,
+       "errors": 0,
+       "rps": 30418.3,
+       "p50": 0.452,
+       "p95": 0.933,
+       "p99": 1.637,
+       "peak_rss_mb": 361.390625
+      },
+      "after_load": {
+       "rss_mb": 361.296875,
+       "heap_used_mb": 18.7548828125,
+       "metaspace_mb": 50.7568359375,
+       "classes": 11832
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 244.96875,
+       "heap_used_mb": 15.736328125,
+       "metaspace_mb": 42.8935546875,
+       "classes": 10124
+      },
+      "docs": {
+       "server_ms": 58.00954199730768,
+       "bytes": 102044,
+       "requests": 11,
+       "first_spec_ms": 35.609333999673254
+      },
+      "after_docs": {
+       "rss_mb": 247.765625,
+       "heap_used_mb": 16.2578125,
+       "metaspace_mb": 44.7705078125,
+       "classes": 10518
+      },
+      "load": {
+       "requests": 507018,
+       "errors": 0,
+       "rps": 33801.2,
+       "p50": 0.394,
+       "p95": 0.903,
+       "p99": 1.626,
+       "peak_rss_mb": 393.484375
+      },
+      "after_load": {
+       "rss_mb": 393.484375,
+       "heap_used_mb": 18.658203125,
+       "metaspace_mb": 50.64453125,
+       "classes": 11787
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 31.315195,
+     "jre_mb": 54.050951,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   }
+  },
+  "omni-change-bruzer": {
+   "none": {
+    "startup": [
+     {
+      "spring_s": 0.594,
+      "first_response_s": 0.8009428749992367
+     },
+     {
+      "spring_s": 0.594,
+      "first_response_s": 0.8066393749995768
+     },
+     {
+      "spring_s": 0.59,
+      "first_response_s": 0.7962682920006046
+     },
+     {
+      "spring_s": 0.67,
+      "first_response_s": 0.9140629169996828
+     },
+     {
+      "spring_s": 0.641,
+      "first_response_s": 0.875058125000578
+     },
+     {
+      "spring_s": 0.639,
+      "first_response_s": 0.8667120829995838
+     },
+     {
+      "spring_s": 0.63,
+      "first_response_s": 0.8636765419996664
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 186.046875,
+       "heap_used_mb": 13.0361328125,
+       "metaspace_mb": 36.5556640625,
+       "classes": 8485
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 186.0625,
+       "heap_used_mb": 12.955078125,
+       "metaspace_mb": 36.5556640625,
+       "classes": 8485
+      },
+      "load": {
+       "requests": 252310,
+       "errors": 0,
+       "rps": 16820.7,
+       "p50": 0.673,
+       "p95": 2.18,
+       "p99": 4.476,
+       "peak_rss_mb": 347.078125
+      },
+      "after_load": {
+       "rss_mb": 347.875,
+       "heap_used_mb": 15.1513671875,
+       "metaspace_mb": 39.8427734375,
+       "classes": 8764
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 223.09375,
+       "heap_used_mb": 13.4423828125,
+       "metaspace_mb": 36.5380859375,
+       "classes": 8483
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 219.265625,
+       "heap_used_mb": 13.15625,
+       "metaspace_mb": 36.5380859375,
+       "classes": 8483
+      },
+      "load": {
+       "requests": 281016,
+       "errors": 0,
+       "rps": 18734.4,
+       "p50": 0.612,
+       "p95": 1.968,
+       "p99": 3.783,
+       "peak_rss_mb": 388.6875
+      },
+      "after_load": {
+       "rss_mb": 388.390625,
+       "heap_used_mb": 15.134765625,
+       "metaspace_mb": 39.8349609375,
+       "classes": 8771
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 182.609375,
+       "heap_used_mb": 13.017578125,
+       "metaspace_mb": 36.556640625,
+       "classes": 8485
+      },
+      "docs": null,
+      "after_docs": {
+       "rss_mb": 182.890625,
+       "heap_used_mb": 12.927734375,
+       "metaspace_mb": 36.556640625,
+       "classes": 8485
+      },
+      "load": {
+       "requests": 192924,
+       "errors": 0,
+       "rps": 12861.6,
+       "p50": 0.91,
+       "p95": 2.818,
+       "p99": 5.676,
+       "peak_rss_mb": 376.578125
+      },
+      "after_load": {
+       "rss_mb": 369.5,
+       "heap_used_mb": 15.0498046875,
+       "metaspace_mb": 39.84375,
+       "classes": 8770
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 23.449176,
+     "jre_mb": 54.269127,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.httpserver",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   },
+   "swagger": {
+    "startup": [
+     {
+      "spring_s": 0.842,
+      "first_response_s": 1.0521462080014317
+     },
+     {
+      "spring_s": 0.721,
+      "first_response_s": 0.9322475839999242
+     },
+     {
+      "spring_s": 0.748,
+      "first_response_s": 0.967292790999636
+     },
+     {
+      "spring_s": 0.821,
+      "first_response_s": 1.0555880829997477
+     },
+     {
+      "spring_s": 0.744,
+      "first_response_s": 0.9471359590006614
+     },
+     {
+      "spring_s": 0.803,
+      "first_response_s": 1.044541166998897
+     },
+     {
+      "spring_s": 0.821,
+      "first_response_s": 1.0587276250007562
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 245.125,
+       "heap_used_mb": 16.173828125,
+       "metaspace_mb": 42.80078125,
+       "classes": 9797
+      },
+      "docs": {
+       "server_ms": 64.28995900205337,
+       "bytes": 2281751,
+       "requests": 8,
+       "first_spec_ms": 26.076625001223874
+      },
+      "after_docs": {
+       "rss_mb": 242.265625,
+       "heap_used_mb": 16.634765625,
+       "metaspace_mb": 44.724609375,
+       "classes": 10210
+      },
+      "load": {
+       "requests": 259211,
+       "errors": 0,
+       "rps": 17280.7,
+       "p50": 0.677,
+       "p95": 2.032,
+       "p99": 3.998,
+       "peak_rss_mb": 383.765625
+      },
+      "after_load": {
+       "rss_mb": 301.921875,
+       "heap_used_mb": 18.83984375,
+       "metaspace_mb": 47.9365234375,
+       "classes": 10481
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 230.125,
+       "heap_used_mb": 15.7900390625,
+       "metaspace_mb": 42.8203125,
+       "classes": 9793
+      },
+      "docs": {
+       "server_ms": 64.12554199960141,
+       "bytes": 2281751,
+       "requests": 8,
+       "first_spec_ms": 25.992041000790778
+      },
+      "after_docs": {
+       "rss_mb": 233.53125,
+       "heap_used_mb": 16.4287109375,
+       "metaspace_mb": 44.7275390625,
+       "classes": 10206
+      },
+      "load": {
+       "requests": 270394,
+       "errors": 0,
+       "rps": 18026.3,
+       "p50": 0.658,
+       "p95": 1.942,
+       "p99": 3.602,
+       "peak_rss_mb": 378.4375
+      },
+      "after_load": {
+       "rss_mb": 371.5,
+       "heap_used_mb": 18.796875,
+       "metaspace_mb": 47.9638671875,
+       "classes": 10493
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 241.15625,
+       "heap_used_mb": 16.16015625,
+       "metaspace_mb": 42.814453125,
+       "classes": 9792
+      },
+      "docs": {
+       "server_ms": 66.8706669985113,
+       "bytes": 2281751,
+       "requests": 8,
+       "first_spec_ms": 27.542292000362067
+      },
+      "after_docs": {
+       "rss_mb": 239.75,
+       "heap_used_mb": 16.591796875,
+       "metaspace_mb": 44.7177734375,
+       "classes": 10204
+      },
+      "load": {
+       "requests": 202115,
+       "errors": 0,
+       "rps": 13474.3,
+       "p50": 0.834,
+       "p95": 2.473,
+       "p99": 6.327,
+       "peak_rss_mb": 382.984375
+      },
+      "after_load": {
+       "rss_mb": 369.3125,
+       "heap_used_mb": 18.7919921875,
+       "metaspace_mb": 47.955078125,
+       "classes": 10499
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 28.820748,
+     "jre_mb": 54.269127,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.httpserver",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   },
+   "apivision": {
+    "startup": [
+     {
+      "spring_s": 0.71,
+      "first_response_s": 0.9146555000006629
+     },
+     {
+      "spring_s": 0.706,
+      "first_response_s": 0.9170371250002063
+     },
+     {
+      "spring_s": 0.726,
+      "first_response_s": 0.9329534999997122
+     },
+     {
+      "spring_s": 1.006,
+      "first_response_s": 1.256958083000427
+     },
+     {
+      "spring_s": 0.792,
+      "first_response_s": 1.0372575410001446
+     },
+     {
+      "spring_s": 0.78,
+      "first_response_s": 1.0146868749998248
+     },
+     {
+      "spring_s": 0.78,
+      "first_response_s": 1.0283066669999243
+     }
+    ],
+    "runs": [
+     {
+      "idle": {
+       "rss_mb": 221.875,
+       "heap_used_mb": 15.3427734375,
+       "metaspace_mb": 42.330078125,
+       "classes": 9721
+      },
+      "docs": {
+       "server_ms": 65.57787400197412,
+       "bytes": 102057,
+       "requests": 11,
+       "first_spec_ms": 30.37304099962057
+      },
+      "after_docs": {
+       "rss_mb": 219.109375,
+       "heap_used_mb": 16.228515625,
+       "metaspace_mb": 44.619140625,
+       "classes": 10193
+      },
+      "load": {
+       "requests": 247129,
+       "errors": 0,
+       "rps": 16475.3,
+       "p50": 0.699,
+       "p95": 2.162,
+       "p99": 4.455,
+       "peak_rss_mb": 389.296875
+      },
+      "after_load": {
+       "rss_mb": 304.03125,
+       "heap_used_mb": 18.4072265625,
+       "metaspace_mb": 47.8564453125,
+       "classes": 10473
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 249.875,
+       "heap_used_mb": 15.888671875,
+       "metaspace_mb": 42.3388671875,
+       "classes": 9717
+      },
+      "docs": {
+       "server_ms": 62.788207998892176,
+       "bytes": 102057,
+       "requests": 11,
+       "first_spec_ms": 30.76225000040722
+      },
+      "after_docs": {
+       "rss_mb": 253.484375,
+       "heap_used_mb": 16.3359375,
+       "metaspace_mb": 44.6015625,
+       "classes": 10191
+      },
+      "load": {
+       "requests": 290180,
+       "errors": 0,
+       "rps": 19345.3,
+       "p50": 0.606,
+       "p95": 1.869,
+       "p99": 3.291,
+       "peak_rss_mb": 418.15625
+      },
+      "after_load": {
+       "rss_mb": 397.828125,
+       "heap_used_mb": 18.3544921875,
+       "metaspace_mb": 47.849609375,
+       "classes": 10480
+      }
+     },
+     {
+      "idle": {
+       "rss_mb": 244.921875,
+       "heap_used_mb": 15.400390625,
+       "metaspace_mb": 42.3408203125,
+       "classes": 9727
+      },
+      "docs": {
+       "server_ms": 59.92754200087802,
+       "bytes": 102057,
+       "requests": 11,
+       "first_spec_ms": 29.672124999706284
+      },
+      "after_docs": {
+       "rss_mb": 242.40625,
+       "heap_used_mb": 16.12109375,
+       "metaspace_mb": 44.6337890625,
+       "classes": 10199
+      },
+      "load": {
+       "requests": 261479,
+       "errors": 0,
+       "rps": 17431.9,
+       "p50": 0.686,
+       "p95": 2.053,
+       "p99": 3.719,
+       "peak_rss_mb": 407.265625
+      },
+      "after_load": {
+       "rss_mb": 407.28125,
+       "heap_used_mb": 18.2763671875,
+       "metaspace_mb": 47.892578125,
+       "classes": 10496
+      }
+     }
+    ],
+    "disk": {
+     "jar_mb": 27.507057,
+     "jre_mb": 54.269127,
+     "modules": [
+      "java.base",
+      "java.compiler",
+      "java.desktop",
+      "java.instrument",
+      "java.management",
+      "java.naming",
+      "java.net.http",
+      "java.prefs",
+      "java.scripting",
+      "java.security.jgss",
+      "java.sql",
+      "jdk.httpserver",
+      "jdk.jfr",
+      "jdk.unsupported"
+     ]
+    }
+   }
+  }
+ }
+}

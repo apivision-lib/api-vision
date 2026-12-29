@@ -1,0 +1,22 @@
+// Shared by the five benchmark applications. Choose the API docs UI with -Pdocs=none|swagger|apivision.
+apply plugin: 'org.springframework.boot'
+
+def docs = providers.gradleProperty('docs').getOrElse('none')
+if (!(docs in ['none', 'swagger', 'apivision'])) {
+    throw new GradleException("Unknown docs variant '$docs'. Use none, swagger or apivision.")
+}
+
+dependencies {
+    testImplementation 'org.springframework.boot:spring-boot-starter-test'
+    if (docs == 'swagger') {
+        implementation 'org.springdoc:springdoc-openapi-starter-webmvc-ui:3.3.1'
+    }
+    if (docs == 'apivision') {
+        // The built jar, not the project's classes.
+        implementation project(':apivision')
+    }
+}
+
+tasks.named('bootJar') {
+    archiveFileName = docs == 'none' ? "${project.name}.jar" : "${project.name}-${docs}.jar"
+}

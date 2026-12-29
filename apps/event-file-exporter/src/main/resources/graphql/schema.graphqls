@@ -1,0 +1,28 @@
+type Query {
+  events: [Event!]!
+  event(id: ID!): Event
+  exports: [ExportJob!]!
+  export(id: ID!): ExportJob
+  formats: [String!]!
+}
+
+type Mutation {
+  createEvent(name: String!, payload: String!): Event!
+  deleteEvent(id: ID!): Boolean!
+  createExport(eventIds: [ID!]!, format: String!): ExportJob!
+  cancelExport(id: ID!): ExportJob!
+  deleteExport(id: ID!): Boolean!
+}
+
+type Event {
+  id: ID!
+  name: String!
+  payload: String!
+}
+
+type ExportJob {
+  id: ID!
+  format: String!
+  status: String!
+  content: String!
+}

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="450" viewBox="0 0 860 450" font-family="system-ui,-apple-system,Segoe UI,sans-serif" role="img" aria-label="Startup time until the first response (s)">
+<rect width="860" height="450" rx="8" fill="#ffffff"/>
+<text x="20" y="30" font-size="16" font-weight="600" fill="#17191b">Startup time until the first response (s)</text>
+<text x="20" y="50" font-size="12" fill="#5c6166">Median of 7 cold JVM starts. Lower is better.</text>
+<rect x="20" y="64" width="10" height="10" rx="2" fill="#257de0"/><text x="36" y="73" font-size="12" fill="#17191b">No docs UI</text>
+<rect x="126" y="64" width="10" height="10" rx="2" fill="#f47230"/><text x="142" y="73" font-size="12" fill="#17191b">Swagger UI</text>
+<rect x="232" y="64" width="10" height="10" rx="2" fill="#00b894"/><text x="248" y="73" font-size="12" fill="#17191b">API Vision</text>
+<line x1="190.0" x2="190.0" y1="84" y2="424" stroke="#e6e8ea"/><text x="190.0" y="440" font-size="11" text-anchor="middle" fill="#5c6166">0.00</text>
+<line x1="284.4" x2="284.4" y1="84" y2="424" stroke="#e6e8ea"/><text x="284.4" y="440" font-size="11" text-anchor="middle" fill="#5c6166">0.25</text>
+<line x1="378.7" x2="378.7" y1="84" y2="424" stroke="#e6e8ea"/><text x="378.7" y="440" font-size="11" text-anchor="middle" fill="#5c6166">0.50</text>
+<line x1="473.1" x2="473.1" y1="84" y2="424" stroke="#e6e8ea"/><text x="473.1" y="440" font-size="11" text-anchor="middle" fill="#5c6166">0.75</text>
+<line x1="567.5" x2="567.5" y1="84" y2="424" stroke="#e6e8ea"/><text x="567.5" y="440" font-size="11" text-anchor="middle" fill="#5c6166">1.00</text>
+<line x1="661.8" x2="661.8" y1="84" y2="424" stroke="#e6e8ea"/><text x="661.8" y="440" font-size="11" text-anchor="middle" fill="#5c6166">1.25</text>
+<line x1="756.2" x2="756.2" y1="84" y2="424" stroke="#e6e8ea"/><text x="756.2" y="440" font-size="11" text-anchor="middle" fill="#5c6166">1.50</text>
+<text x="180" y="120.0" font-size="12" text-anchor="end" fill="#17191b">shipment-manifestation</text>
+<path d="M190 92H482.6Q486.6 92 486.6 96V102Q486.6 106 482.6 106H190Z" fill="#257de0"><title>shipment-manifestation, No docs UI: 0.79 s (min 0.74, max 0.86)</title></path>
+<line x1="469.9" x2="513.0" y1="99.0" y2="99.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="519.0" y="103" font-size="11" fill="#5c6166">0.79</text>
+<path d="M190 108H523.1Q527.1 108 527.1 112V118Q527.1 122 523.1 122H190Z" fill="#f47230"><title>shipment-manifestation, Swagger UI: 0.89 s (min 0.87, max 0.97)</title></path>
+<line x1="519.0" x2="556.3" y1="115.0" y2="115.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="562.3" y="119" font-size="11" fill="#5c6166">0.89</text>
+<path d="M190 124H529.6Q533.6 124 533.6 128V134Q533.6 138 529.6 138H190Z" fill="#00b894"><title>shipment-manifestation, API Vision: 0.91 s (min 0.85, max 0.96)</title></path>
+<line x1="510.1" x2="552.6" y1="131.0" y2="131.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="558.6" y="135" font-size="11" fill="#5c6166">0.91</text>
+<text x="180" y="186.0" font-size="12" text-anchor="end" fill="#17191b">order-processor</text>
+<path d="M190 158H621.1Q625.1 158 625.1 162V168Q625.1 172 621.1 172H190Z" fill="#257de0"><title>order-processor, No docs UI: 1.15 s (min 1.05, max 1.25)</title></path>
+<line x1="587.7" x2="662.3" y1="165.0" y2="165.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="668.3" y="169" font-size="11" fill="#5c6166">1.15</text>
+<path d="M190 174H656.5Q660.5 174 660.5 178V184Q660.5 188 656.5 188H190Z" fill="#f47230"><title>order-processor, Swagger UI: 1.25 s (min 1.20, max 1.40)</title></path>
+<line x1="642.7" x2="717.6" y1="181.0" y2="181.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="723.6" y="185" font-size="11" fill="#5c6166">1.25</text>
+<path d="M190 190H649.1Q653.1 190 653.1 194V200Q653.1 204 649.1 204H190Z" fill="#00b894"><title>order-processor, API Vision: 1.23 s (min 1.16, max 1.30)</title></path>
+<line x1="629.2" x2="680.9" y1="197.0" y2="197.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="686.9" y="201" font-size="11" fill="#5c6166">1.23</text>
+<text x="180" y="252.0" font-size="12" text-anchor="end" fill="#17191b">event-file-exporter</text>
+<path d="M190 224H675.3Q679.3 224 679.3 228V234Q679.3 238 675.3 238H190Z" fill="#257de0"><title>event-file-exporter, No docs UI: 1.30 s (min 1.21, max 1.37)</title></path>
+<line x1="645.4" x2="708.0" y1="231.0" y2="231.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="714.0" y="235" font-size="11" fill="#5c6166">1.30</text>
+<path d="M190 240H729.8Q733.8 240 733.8 244V250Q733.8 254 729.8 254H190Z" fill="#f47230"><title>event-file-exporter, Swagger UI: 1.44 s (min 1.34, max 1.50)</title></path>
+<line x1="695.8" x2="757.3" y1="247.0" y2="247.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="763.3" y="251" font-size="11" fill="#5c6166">1.44</text>
+<path d="M190 256H722.2Q726.2 256 726.2 260V266Q726.2 270 722.2 270H190Z" fill="#00b894"><title>event-file-exporter, API Vision: 1.42 s (min 1.31, max 1.53)</title></path>
+<line x1="685.1" x2="768.4" y1="263.0" y2="263.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="774.4" y="267" font-size="11" fill="#5c6166">1.42</text>
+<text x="180" y="318.0" font-size="12" text-anchor="end" fill="#17191b">zip-operator-export</text>
+<path d="M190 290H530.2Q534.2 290 534.2 294V300Q534.2 304 530.2 304H190Z" fill="#257de0"><title>zip-operator-export, No docs UI: 0.91 s (min 0.84, max 1.04)</title></path>
+<line x1="505.5" x2="583.4" y1="297.0" y2="297.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="589.4" y="301" font-size="11" fill="#5c6166">0.91</text>
+<path d="M190 306H600.4Q604.4 306 604.4 310V316Q604.4 320 600.4 320H190Z" fill="#f47230"><title>zip-operator-export, Swagger UI: 1.10 s (min 0.98, max 1.14)</title></path>
+<line x1="558.2" x2="620.7" y1="313.0" y2="313.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="626.7" y="317" font-size="11" fill="#5c6166">1.10</text>
+<path d="M190 322H590.1Q594.1 322 594.1 326V332Q594.1 336 590.1 336H190Z" fill="#00b894"><title>zip-operator-export, API Vision: 1.07 s (min 0.95, max 1.24)</title></path>
+<line x1="548.9" x2="656.4" y1="329.0" y2="329.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="662.4" y="333" font-size="11" fill="#5c6166">1.07</text>
+<text x="180" y="384.0" font-size="12" text-anchor="end" fill="#17191b">omni-change-bruzer</text>
+<path d="M190 356H512.0Q516.0 356 516.0 360V366Q516.0 370 512.0 370H190Z" fill="#257de0"><title>omni-change-bruzer, No docs UI: 0.86 s (min 0.80, max 0.91)</title></path>
+<line x1="490.6" x2="535.0" y1="363.0" y2="363.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="541.0" y="367" font-size="11" fill="#5c6166">0.86</text>
+<path d="M190 372H580.3Q584.3 372 584.3 376V382Q584.3 386 580.3 386H190Z" fill="#f47230"><title>omni-change-bruzer, Swagger UI: 1.04 s (min 0.93, max 1.06)</title></path>
+<line x1="541.9" x2="589.6" y1="379.0" y2="379.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="595.6" y="383" font-size="11" fill="#5c6166">1.04</text>
+<path d="M190 388H569.0Q573.0 388 573.0 392V398Q573.0 402 569.0 402H190Z" fill="#00b894"><title>omni-change-bruzer, API Vision: 1.01 s (min 0.91, max 1.26)</title></path>
+<line x1="535.2" x2="664.4" y1="395.0" y2="395.0" stroke="#17191b" stroke-width="1" opacity=".55"/>
+<text x="670.4" y="399" font-size="11" fill="#5c6166">1.01</text>
+</svg>

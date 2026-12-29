@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="370" viewBox="0 0 860 370" font-family="system-ui,-apple-system,Segoe UI,sans-serif" role="img" aria-label="Downloaded on a first visit to the docs (KB)">
+<rect width="860" height="370" rx="8" fill="#191919"/>
+<text x="20" y="30" font-size="16" font-weight="600" fill="#efefef">Downloaded on a first visit to the docs (KB)</text>
+<text x="20" y="50" font-size="12" fill="#9c9c9c">UI files and the API description, uncompressed. Lower is better.</text>
+<rect x="20" y="64" width="10" height="10" rx="2" fill="#e76624"/><text x="36" y="73" font-size="12" fill="#efefef">Swagger UI</text>
+<rect x="126" y="64" width="10" height="10" rx="2" fill="#00a888"/><text x="142" y="73" font-size="12" fill="#efefef">API Vision</text>
+<line x1="190.0" x2="190.0" y1="84" y2="344" stroke="#303030"/><text x="190.0" y="360" font-size="11" text-anchor="middle" fill="#9c9c9c">0</text>
+<line x1="316.5" x2="316.5" y1="84" y2="344" stroke="#303030"/><text x="316.5" y="360" font-size="11" text-anchor="middle" fill="#9c9c9c">500</text>
+<line x1="443.1" x2="443.1" y1="84" y2="344" stroke="#303030"/><text x="443.1" y="360" font-size="11" text-anchor="middle" fill="#9c9c9c">1,000</text>
+<line x1="569.6" x2="569.6" y1="84" y2="344" stroke="#303030"/><text x="569.6" y="360" font-size="11" text-anchor="middle" fill="#9c9c9c">1,500</text>
+<line x1="696.1" x2="696.1" y1="84" y2="344" stroke="#303030"/><text x="696.1" y="360" font-size="11" text-anchor="middle" fill="#9c9c9c">2,000</text>
+<text x="180" y="112.0" font-size="12" text-anchor="end" fill="#efefef">shipment-manifestation</text>
+<path d="M190 92H764.4Q768.4 92 768.4 96V102Q768.4 106 764.4 106H190Z" fill="#e76624"><title>shipment-manifestation, Swagger UI: 2,286 KB (min 2,286, max 2,286)</title></path>
+<line x1="768.4" x2="768.4" y1="99.0" y2="99.0" stroke="#efefef" stroke-width="1" opacity=".55"/>
+<text x="774.4" y="103" font-size="11" fill="#9c9c9c">2,286</text>
+<path d="M190 108H212.8Q216.8 108 216.8 112V118Q216.8 122 212.8 122H190Z" fill="#00a888"><title>shipment-manifestation, API Vision: 106 KB (min 106, max 106)</title></path>
+<line x1="216.8" x2="216.8" y1="115.0" y2="115.0" stroke="#efefef" stroke-width="1" opacity=".55"/>
+<text x="222.8" y="119" font-size="11" fill="#9c9c9c">106</text>
+<text x="180" y="162.0" font-size="12" text-anchor="end" fill="#efefef">order-processor</text>
+<path d="M190 142H763.8Q767.8 142 767.8 146V152Q767.8 156 763.8 156H190Z" fill="#e76624"><title>order-processor, Swagger UI: 2,283 KB (min 2,283, max 2,283)</title></path>
+<line x1="767.8" x2="767.8" y1="149.0" y2="149.0" stroke="#efefef" stroke-width="1" opacity=".55"/>
+<text x="773.8" y="153" font-size="11" fill="#9c9c9c">2,283</text>
+<path d="M190 158H212.2Q216.2 158 216.2 162V168Q216.2 172 212.2 172H190Z" fill="#00a888"><title>order-processor, API Vision: 104 KB (min 104, max 104)</title></path>
+<line x1="216.2" x2="216.2" y1="165.0" y2="165.0" stroke="#efefef" stroke-width="1" opacity=".55"/>
+<text x="222.2" y="169" font-size="11" fill="#9c9c9c">104</text>
+<text x="180" y="212.0" font-size="12" text-anchor="end" fill="#efefef">event-file-exporter</text>
+<path d="M190 192H763.4Q767.4 192 767.4 196V202Q767.4 206 763.4 206H190Z" fill="#e76624"><title>event-file-exporter, Swagger UI: 2,282 KB (min 2,282, max 2,282)</title></path>
+<line x1="767.4" x2="767.4" y1="199.0" y2="199.0" stroke="#efefef" stroke-width="1" opacity=".55"/>
+<text x="773.4" y="203" font-size="11" fill="#9c9c9c">2,282</text>
+<path d="M190 208H211.8Q215.8 208 215.8 212V218Q215.8 222 211.8 222H190Z" fill="#00a888"><title>event-file-exporter, API Vision: 102 KB (min 102, max 102)</title></path>
+<line x1="215.8" x2="215.8" y1="215.0" y2="215.0" stroke="#efefef" stroke-width="1" opacity=".55"/>
+<text x="221.8" y="219" font-size="11" fill="#9c9c9c">102</text>
+<text x="180" y="262.0" font-size="12" text-anchor="end" fill="#efefef">zip-operator-export</text>
+<path d="M190 242H763.4Q767.4 242 767.4 246V252Q767.4 256 763.4 256H190Z" fill="#e76624"><title>zip-operator-export, Swagger UI: 2,282 KB (min 2,282, max 2,282)</title></path>
+<line x1="767.4" x2="767.4" y1="249.0" y2="249.0" stroke="#efefef" stroke-width="1" opacity=".55"/>
+<text x="773.4" y="253" font-size="11" fill="#9c9c9c">2,282</text>
+<path d="M190 258H211.8Q215.8 258 215.8 262V268Q215.8 272 211.8 272H190Z" fill="#00a888"><title>zip-operator-export, API Vision: 102 KB (min 102, max 102)</title></path>
+<line x1="215.8" x2="215.8" y1="265.0" y2="265.0" stroke="#efefef" stroke-width="1" opacity=".55"/>
+<text x="221.8" y="269" font-size="11" fill="#9c9c9c">102</text>
+<text x="180" y="312.0" font-size="12" text-anchor="end" fill="#efefef">omni-change-bruzer</text>
+<path d="M190 292H763.4Q767.4 292 767.4 296V302Q767.4 306 763.4 306H190Z" fill="#e76624"><title>omni-change-bruzer, Swagger UI: 2,282 KB (min 2,282, max 2,282)</title></path>
+<line x1="767.4" x2="767.4" y1="299.0" y2="299.0" stroke="#efefef" stroke-width="1" opacity=".55"/>
+<text x="773.4" y="303" font-size="11" fill="#9c9c9c">2,282</text>
+<path d="M190 308H211.8Q215.8 308 215.8 312V318Q215.8 322 211.8 322H190Z" fill="#00a888"><title>omni-change-bruzer, API Vision: 102 KB (min 102, max 102)</title></path>
+<line x1="215.8" x2="215.8" y1="315.0" y2="315.0" stroke="#efefef" stroke-width="1" opacity=".55"/>
+<text x="221.8" y="319" font-size="11" fill="#9c9c9c">102</text>
+</svg>

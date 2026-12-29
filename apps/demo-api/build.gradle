@@ -1,0 +1,14 @@
+apply plugin: 'org.springframework.boot'
+
+dependencies {
+    implementation project(':apivision')
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+    implementation 'org.springframework.boot:spring-boot-starter-graphql'
+    implementation 'org.springframework.boot:spring-boot-starter-webservices'
+    implementation 'wsdl4j:wsdl4j'
+    // Try the log in: ./gradlew :demo-api:bootRun -PwithSecurity
+    if (project.hasProperty('withSecurity')) {
+        implementation 'org.springframework.boot:spring-boot-starter-security'
+    }
+    testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+}

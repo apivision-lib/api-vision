@@ -1,0 +1,14 @@
+rootProject.name = 'swagger-lab'
+
+include 'apivision'
+// The same library built for Spring Boot 3
+include 'apivision-boot3'
+include 'apps:demo-api'
+
+// The five benchmark applications (see BENCHMARK.md) and the code they share
+include 'apps:app-security'
+include 'apps:shipment-manifestation'
+include 'apps:order-processor'
+include 'apps:event-file-exporter'
+include 'apps:zip-operator-export'
+include 'apps:omni-change-bruzer'

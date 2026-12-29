@@ -1,0 +1,36 @@
+apply plugin: 'java-library'
+apply plugin: 'maven-publish'
+
+dependencies {
+    // Spec generation only: springdoc's Swagger UI is deliberately not included.
+    api 'org.springdoc:springdoc-openapi-starter-webmvc-api:3.3.1'
+    api 'org.springframework.boot:spring-boot-starter-webmvc'
+    annotationProcessor 'org.springframework.boot:spring-boot-configuration-processor'
+    testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
+}
+
+dependencies {
+    // Optional: used only when the application already has Spring Security.
+    compileOnly 'org.springframework.boot:spring-boot-starter-security'
+    testImplementation 'org.springframework.boot:spring-boot-starter-security'
+    testImplementation 'org.springframework.boot:spring-boot-starter-security-test'
+    // GraphQL is detected by name, so only the tests need it.
+    testImplementation 'org.springframework.boot:spring-boot-starter-graphql'
+    testImplementation 'org.springframework.boot:spring-boot-starter-webservices'
+    testImplementation 'wsdl4j:wsdl4j'
+}
+
+// Publishes the jar to build/local-repo, where the Maven build picks it up.
+publishing {
+    publications {
+        jar(MavenPublication) {
+            from components.java
+            versionMapping {
+                allVariants { fromResolutionResult() }
+            }
+        }
+    }
+    repositories {
+        maven { url = rootProject.layout.buildDirectory.dir('local-repo') }
+    }
+}

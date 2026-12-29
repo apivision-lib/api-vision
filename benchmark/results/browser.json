@@ -1,0 +1,3 @@
+{"app": "shipment-manifestation", "note": "one first visit each, Claude desktop browser pane, same machine",
+ "swagger":   {"requests": 8,  "decoded_kb": 2286, "dom_content_loaded_ms": 91, "load_ms": 99, "js_heap_mb": 17.7, "dom_elements": 373, "external_hosts": []},
+ "apivision": {"requests": 12, "decoded_kb": 113,  "dom_content_loaded_ms": 49, "load_ms": 58, "js_heap_mb": 18.6, "dom_elements": 138, "external_hosts": ["fonts.googleapis.com"]}}

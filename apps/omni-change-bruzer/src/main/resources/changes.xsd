@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:tns="http://example.com/changes"
+           targetNamespace="http://example.com/changes" elementFormDefault="qualified">
+  <xs:complexType name="Change">
+    <xs:sequence><xs:element name="id" type="xs:long"/><xs:element name="title" type="xs:string"/><xs:element name="system" type="xs:string"/><xs:element name="status" type="xs:string"/></xs:sequence>
+  </xs:complexType>
+  <xs:element name="CreateChangeRequest">
+    <xs:complexType><xs:sequence><xs:element name="title" type="xs:string"/><xs:element name="system" type="xs:string"/></xs:sequence></xs:complexType>
+  </xs:element>
+  <xs:element name="CreateChangeResponse">
+    <xs:complexType><xs:sequence><xs:element name="change" type="tns:Change"/></xs:sequence></xs:complexType>
+  </xs:element>
+  <xs:element name="GetChangeRequest">
+    <xs:complexType><xs:sequence><xs:element name="id" type="xs:long"/></xs:sequence></xs:complexType>
+  </xs:element>
+  <xs:element name="GetChangeResponse">
+    <xs:complexType><xs:sequence><xs:element name="change" type="tns:Change"/></xs:sequence></xs:complexType>
+  </xs:element>
+  <xs:element name="ListChangesRequest">
+    <xs:complexType><xs:sequence><xs:element name="system" type="xs:string" minOccurs="0"/></xs:sequence></xs:complexType>
+  </xs:element>
+  <xs:element name="ListChangesResponse">
+    <xs:complexType><xs:sequence><xs:element name="change" type="tns:Change" minOccurs="0" maxOccurs="unbounded"/></xs:sequence></xs:complexType>
+  </xs:element>
+  <xs:element name="ApproveChangeRequest">
+    <xs:complexType><xs:sequence><xs:element name="id" type="xs:long"/></xs:sequence></xs:complexType>
+  </xs:element>
+  <xs:element name="ApproveChangeResponse">
+    <xs:complexType><xs:sequence><xs:element name="change" type="tns:Change"/></xs:sequence></xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteChangeRequest">
+    <xs:complexType><xs:sequence><xs:element name="id" type="xs:long"/></xs:sequence></xs:complexType>
+  </xs:element>
+  <xs:element name="DeleteChangeResponse">
+    <xs:complexType><xs:sequence><xs:element name="deleted" type="xs:boolean"/></xs:sequence></xs:complexType>
+  </xs:element>
+</xs:schema>

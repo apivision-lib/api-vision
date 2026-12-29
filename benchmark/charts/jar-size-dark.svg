@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="450" viewBox="0 0 860 450" font-family="system-ui,-apple-system,Segoe UI,sans-serif" role="img" aria-label="Application jar size (MB)">
+<rect width="860" height="450" rx="8" fill="#191919"/>
+<text x="20" y="30" font-size="16" font-weight="600" fill="#efefef">Application jar size (MB)</text>
+<text x="20" y="50" font-size="12" fill="#9c9c9c">Executable Spring Boot jar. Lower is better.</text>
+<rect x="20" y="64" width="10" height="10" rx="2" fill="#338ced"/><text x="36" y="73" font-size="12" fill="#efefef">No docs UI</text>
+<rect x="126" y="64" width="10" height="10" rx="2" fill="#e76624"/><text x="142" y="73" font-size="12" fill="#efefef">Swagger UI</text>
+<rect x="232" y="64" width="10" height="10" rx="2" fill="#00a888"/><text x="248" y="73" font-size="12" fill="#efefef">API Vision</text>
+<line x1="190.0" x2="190.0" y1="84" y2="424" stroke="#303030"/><text x="190.0" y="440" font-size="11" text-anchor="middle" fill="#9c9c9c">0</text>
+<line x1="268.9" x2="268.9" y1="84" y2="424" stroke="#303030"/><text x="268.9" y="440" font-size="11" text-anchor="middle" fill="#9c9c9c">5</text>
+<line x1="347.9" x2="347.9" y1="84" y2="424" stroke="#303030"/><text x="347.9" y="440" font-size="11" text-anchor="middle" fill="#9c9c9c">10</text>
+<line x1="426.8" x2="426.8" y1="84" y2="424" stroke="#303030"/><text x="426.8" y="440" font-size="11" text-anchor="middle" fill="#9c9c9c">15</text>
+<line x1="505.8" x2="505.8" y1="84" y2="424" stroke="#303030"/><text x="505.8" y="440" font-size="11" text-anchor="middle" fill="#9c9c9c">20</text>
+<line x1="584.7" x2="584.7" y1="84" y2="424" stroke="#303030"/><text x="584.7" y="440" font-size="11" text-anchor="middle" fill="#9c9c9c">25</text>
+<line x1="663.6" x2="663.6" y1="84" y2="424" stroke="#303030"/><text x="663.6" y="440" font-size="11" text-anchor="middle" fill="#9c9c9c">30</text>
+<line x1="742.6" x2="742.6" y1="84" y2="424" stroke="#303030"/><text x="742.6" y="440" font-size="11" text-anchor="middle" fill="#9c9c9c">35</text>
+<text x="180" y="120.0" font-size="12" text-anchor="end" fill="#efefef">shipment-manifestation</text>
+<path d="M190 92H533.2Q537.2 92 537.2 96V102Q537.2 106 533.2 106H190Z" fill="#338ced"><title>shipment-manifestation, No docs UI: 22.0 MB (min 22.0, max 22.0)</title></path>
+<text x="543.2" y="103" font-size="11" fill="#9c9c9c">22.0</text>
+<path d="M190 108H594.7Q598.7 108 598.7 112V118Q598.7 122 594.7 122H190Z" fill="#e76624"><title>shipment-manifestation, Swagger UI: 25.9 MB (min 25.9, max 25.9)</title></path>
+<text x="604.7" y="119" font-size="11" fill="#9c9c9c">25.9</text>
+<path d="M190 124H573.9Q577.9 124 577.9 128V134Q577.9 138 573.9 138H190Z" fill="#00a888"><title>shipment-manifestation, API Vision: 24.6 MB (min 24.6, max 24.6)</title></path>
+<text x="583.9" y="135" font-size="11" fill="#9c9c9c">24.6</text>
+<text x="180" y="186.0" font-size="12" text-anchor="end" fill="#efefef">order-processor</text>
+<path d="M190 158H596.4Q600.4 158 600.4 162V168Q600.4 172 596.4 172H190Z" fill="#338ced"><title>order-processor, No docs UI: 26.0 MB (min 26.0, max 26.0)</title></path>
+<text x="606.4" y="169" font-size="11" fill="#9c9c9c">26.0</text>
+<path d="M190 174H657.9Q661.9 174 661.9 178V184Q661.9 188 657.9 188H190Z" fill="#e76624"><title>order-processor, Swagger UI: 29.9 MB (min 29.9, max 29.9)</title></path>
+<text x="667.9" y="185" font-size="11" fill="#9c9c9c">29.9</text>
+<path d="M190 190H637.2Q641.2 190 641.2 194V200Q641.2 204 637.2 204H190Z" fill="#00a888"><title>order-processor, API Vision: 28.6 MB (min 28.6, max 28.6)</title></path>
+<text x="647.2" y="201" font-size="11" fill="#9c9c9c">28.6</text>
+<text x="180" y="252.0" font-size="12" text-anchor="end" fill="#efefef">event-file-exporter</text>
+<path d="M190 224H676.5Q680.5 224 680.5 228V234Q680.5 238 676.5 238H190Z" fill="#338ced"><title>event-file-exporter, No docs UI: 31.1 MB (min 31.1, max 31.1)</title></path>
+<text x="686.5" y="235" font-size="11" fill="#9c9c9c">31.1</text>
+<path d="M190 240H764.4Q768.4 240 768.4 244V250Q768.4 254 764.4 254H190Z" fill="#e76624"><title>event-file-exporter, Swagger UI: 36.6 MB (min 36.6, max 36.6)</title></path>
+<text x="774.4" y="251" font-size="11" fill="#9c9c9c">36.6</text>
+<path d="M190 256H743.7Q747.7 256 747.7 260V266Q747.7 270 743.7 270H190Z" fill="#00a888"><title>event-file-exporter, API Vision: 35.3 MB (min 35.3, max 35.3)</title></path>
+<text x="753.7" y="267" font-size="11" fill="#9c9c9c">35.3</text>
+<text x="180" y="318.0" font-size="12" text-anchor="end" fill="#efefef">zip-operator-export</text>
+<path d="M190 290H613.2Q617.2 290 617.2 294V300Q617.2 304 613.2 304H190Z" fill="#338ced"><title>zip-operator-export, No docs UI: 27.1 MB (min 27.1, max 27.1)</title></path>
+<text x="623.2" y="301" font-size="11" fill="#9c9c9c">27.1</text>
+<path d="M190 306H701.1Q705.1 306 705.1 310V316Q705.1 320 701.1 320H190Z" fill="#e76624"><title>zip-operator-export, Swagger UI: 32.6 MB (min 32.6, max 32.6)</title></path>
+<text x="711.1" y="317" font-size="11" fill="#9c9c9c">32.6</text>
+<path d="M190 322H680.4Q684.4 322 684.4 326V332Q684.4 336 680.4 336H190Z" fill="#00a888"><title>zip-operator-export, API Vision: 31.3 MB (min 31.3, max 31.3)</title></path>
+<text x="690.4" y="333" font-size="11" fill="#9c9c9c">31.3</text>
+<text x="180" y="384.0" font-size="12" text-anchor="end" fill="#efefef">omni-change-bruzer</text>
+<path d="M190 356H556.2Q560.2 356 560.2 360V366Q560.2 370 556.2 370H190Z" fill="#338ced"><title>omni-change-bruzer, No docs UI: 23.4 MB (min 23.4, max 23.4)</title></path>
+<text x="566.2" y="367" font-size="11" fill="#9c9c9c">23.4</text>
+<path d="M190 372H641.0Q645.0 372 645.0 376V382Q645.0 386 641.0 386H190Z" fill="#e76624"><title>omni-change-bruzer, Swagger UI: 28.8 MB (min 28.8, max 28.8)</title></path>
+<text x="651.0" y="383" font-size="11" fill="#9c9c9c">28.8</text>
+<path d="M190 388H620.3Q624.3 388 624.3 392V398Q624.3 402 620.3 402H190Z" fill="#00a888"><title>omni-change-bruzer, API Vision: 27.5 MB (min 27.5, max 27.5)</title></path>
+<text x="630.3" y="399" font-size="11" fill="#9c9c9c">27.5</text>
+</svg>

@@ -1,0 +1,30 @@
+type Query {
+  archives: [Archive!]!
+  archive(id: ID!): Archive
+  entries(archiveId: ID!): [Entry!]!
+  exportBase64(id: ID!): String
+  stats: Stats!
+}
+
+type Mutation {
+  createArchive(name: String!): Archive!
+  addEntry(archiveId: ID!, name: String!, content: String!): Archive!
+  deleteArchive(id: ID!): Boolean!
+}
+
+type Archive {
+  id: ID!
+  name: String!
+  entryCount: Int!
+  sizeBytes: Int!
+}
+
+type Entry {
+  name: String!
+  sizeBytes: Int!
+}
+
+type Stats {
+  archives: Int!
+  entries: Int!
+}
