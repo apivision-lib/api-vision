@@ -1,7 +1,0 @@
-apply from: '../app.gradle'
-
-dependencies {
-    implementation 'org.springframework.boot:spring-boot-starter-webmvc'
-    implementation 'org.springframework.boot:spring-boot-starter-webservices'
-    implementation 'wsdl4j:wsdl4j'
-}

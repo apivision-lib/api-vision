@@ -110,17 +110,18 @@ Five apps (REST, GraphQL, SOAP), each built with no docs UI, with Swagger UI and
 Swagger UI or a little less. It is not a speed upgrade.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="benchmark/charts/docs-bytes-dark.svg">
-  <img alt="Downloaded on a first visit to the docs (KB)" src="benchmark/charts/docs-bytes.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/docs-bytes-dark.svg">
+  <img alt="Downloaded on a first visit to the docs (KB)" src="docs/docs-bytes.svg">
 </picture>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="benchmark/charts/jar-size-dark.svg">
-  <img alt="Application jar size (MB)" src="benchmark/charts/jar-size.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/jar-size-dark.svg">
+  <img alt="Application jar size (MB)" src="docs/jar-size.svg">
 </picture>
 
 Measured on one laptop (Apple M5) with the load generator on the same machine, so read these as comparisons, not
-capacity figures. All charts, raw data and the method: **[BENCHMARK.md](BENCHMARK.md)**.
+capacity figures. The test apps, scripts and raw results are not part of the current code; they are kept in
+[an earlier commit](https://github.com/sanjay-s-far/api-vision/blob/e291b49/BENCHMARK.md).
 
 ## Features
 
@@ -165,36 +166,13 @@ show it up front.
 | `apivision.spec-url` | `/v3/api-docs` |
 | `apivision.login.enabled` | `true` |
 
-## Try the demo
-
-```bash
-./gradlew :apps:demo-api:bootRun
-```
-
-Open http://localhost:8080/apivision for REST, GraphQL and SOAP examples. Add `-PwithSecurity` to see the log in;
-the user is `user` and the password is printed at startup.
-
 ## Project layout
 
 ```
-apivision/          the library
+apivision/          the library and its tests
 apivision-boot3/    the same sources built for Spring Boot 3
-apps/               demo app and the five benchmark apps
-benchmark/          scripts, raw results and charts
+docs/               images used by this page
 ```
-
-The benchmark apps build with Gradle and Maven; `docs` picks `none`, `swagger` or `apivision`:
-
-```bash
-./gradlew :apps:shipment-manifestation:bootRun -Pdocs=apivision
-```
-
-```bash
-./gradlew :apivision:publish && cd apps && mvn verify -Ddocs=apivision
-```
-
-For the two secured apps set `APP_PASSWORD` (12 characters or more); the user is `admin`. Set `COOKIE_SECURE=false`
-to use command-line tools over plain HTTP.
 
 ## Tests
 

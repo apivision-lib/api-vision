@@ -20,7 +20,7 @@ dependencies {
     testImplementation 'wsdl4j:wsdl4j'
 }
 
-// Publishes the jar to build/local-repo, where the Maven build picks it up.
+// For ./gradlew publishToMavenLocal
 publishing {
     publications {
         jar(MavenPublication) {
@@ -29,8 +29,5 @@ publishing {
                 allVariants { fromResolutionResult() }
             }
         }
-    }
-    repositories {
-        maven { url = rootProject.layout.buildDirectory.dir('local-repo') }
     }
 }
