@@ -3,10 +3,10 @@ plugins {
 }
 
 subprojects {
-    apply plugin: 'java'
+    apply plugin: 'java-library'
 
-    group = 'io.github.sanjay-s-far'
-    version = '0.1.0-SNAPSHOT'
+    group = 'io.github.apivision-lib'
+    version = '0.1.0'
 
     repositories {
         mavenCentral()
@@ -17,9 +17,18 @@ subprojects {
     def bom = boot3 ? 'org.springframework.boot:spring-boot-dependencies:3.5.16'
             : org.springframework.boot.gradle.plugin.SpringBootPlugin.BOM_COORDINATES
 
+    // The Boot BOM only picks versions for this build. Keeping it out of the published
+    // dependencies means the application's own Spring Boot version is left alone.
+    configurations {
+        bomVersions {
+            canBeConsumed = false
+            canBeResolved = false
+        }
+        [compileClasspath, runtimeClasspath, testCompileClasspath, testRuntimeClasspath, annotationProcessor]*.extendsFrom(bomVersions)
+    }
+
     dependencies {
-        implementation platform(bom)
-        annotationProcessor platform(bom)
+        bomVersions platform(bom)
         testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
     }
 
@@ -30,5 +39,103 @@ subprojects {
 
     tasks.named('test') {
         useJUnitPlatform()
+    }
+}
+
+// What Maven Central asks for: sources, Javadoc, project details and signatures.
+// ./gradlew centralBundle writes build/central-bundle.zip, to upload at central.sonatype.com.
+def signingKey = providers.gradleProperty('signing.gnupg.keyName')
+
+subprojects {
+    apply plugin: 'java-library'
+    apply plugin: 'maven-publish'
+    apply plugin: 'signing'
+
+    java {
+        withSourcesJar()
+        withJavadocJar()
+    }
+
+    tasks.withType(Javadoc).configureEach {
+        options.addBooleanOption('Xdoclint:none', true)
+    }
+
+    tasks.withType(Jar).configureEach {
+        from(rootProject.file('LICENSE')) { into 'META-INF' }
+    }
+
+    publishing {
+        publications {
+            jar(MavenPublication) {
+                from components.java
+                versionMapping {
+                    allVariants { fromResolutionResult() }
+                }
+                pom {
+                    name = project.name
+                    description = 'One workspace for REST, GraphQL and SOAP in Spring Boot' +
+                            (project.name == 'apivision-boot3' ? ' 3.' : ' 4.')
+                    url = 'https://github.com/apivision-lib/api-vision'
+                    licenses {
+                        license {
+                            name = 'Apache-2.0'
+                            url = 'https://www.apache.org/licenses/LICENSE-2.0.txt'
+                        }
+                    }
+                    developers {
+                        developer {
+                            id = 'apivision-lib'
+                            name = 'API Vision'
+                            url = 'https://github.com/apivision-lib'
+                        }
+                    }
+                    scm {
+                        url = 'https://github.com/apivision-lib/api-vision'
+                        connection = 'scm:git:https://github.com/apivision-lib/api-vision.git'
+                        developerConnection = 'scm:git:ssh://git@github.com/apivision-lib/api-vision.git'
+                    }
+                }
+            }
+        }
+        repositories {
+            maven {
+                name = 'centralStaging'
+                url = rootProject.layout.buildDirectory.dir('central-staging')
+            }
+        }
+    }
+
+    // Signs with the local gpg, so the key and its passphrase never enter the build files.
+    if (signingKey.present) {
+        signing {
+            useGpgCmd()
+            sign publishing.publications.jar
+        }
+    }
+}
+
+def clearStaging = tasks.register('clearStaging', Delete) {
+    delete layout.buildDirectory.dir('central-staging')
+}
+
+subprojects {
+    tasks.withType(PublishToMavenRepository).configureEach {
+        dependsOn clearStaging
+    }
+}
+
+tasks.register('centralBundle', Zip) {
+    group = 'publishing'
+    description = 'Signed upload for the Maven Central portal'
+    dependsOn subprojects.collect { "${it.path}:publishAllPublicationsToCentralStagingRepository" }
+    from layout.buildDirectory.dir('central-staging')
+    exclude '**/maven-metadata*'
+    archiveFileName = 'central-bundle.zip'
+    destinationDirectory = layout.buildDirectory
+    def signed = signingKey.present
+    doFirst {
+        if (!signed) {
+            throw new GradleException('Maven Central needs signatures. Set signing.gnupg.keyName in ~/.gradle/gradle.properties.')
+        }
     }
 }

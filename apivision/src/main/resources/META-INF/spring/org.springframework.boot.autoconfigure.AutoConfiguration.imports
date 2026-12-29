@@ -1,2 +1,2 @@
-io.github.sanjaysfar.apivision.ApiVisionAutoConfiguration
-io.github.sanjaysfar.apivision.ApiVisionSecurityAutoConfiguration
+io.github.apivisionlib.apivision.ApiVisionAutoConfiguration
+io.github.apivisionlib.apivision.ApiVisionSecurityAutoConfiguration

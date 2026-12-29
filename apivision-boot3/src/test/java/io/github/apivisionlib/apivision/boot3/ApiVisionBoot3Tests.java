@@ -1,4 +1,4 @@
-package io.github.sanjaysfar.apivision.boot3;
+package io.github.apivisionlib.apivision.boot3;
 
 import static org.assertj.core.api.Assertions.assertThat;
 

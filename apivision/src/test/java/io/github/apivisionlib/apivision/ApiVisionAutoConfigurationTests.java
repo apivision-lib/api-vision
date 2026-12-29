@@ -1,4 +1,4 @@
-package io.github.sanjaysfar.apivision;
+package io.github.apivisionlib.apivision;
 
 import static org.springframework.test.web.servlet.request.MockMvcRequestBuilders.get;
 import static org.springframework.test.web.servlet.result.MockMvcResultMatchers.jsonPath;

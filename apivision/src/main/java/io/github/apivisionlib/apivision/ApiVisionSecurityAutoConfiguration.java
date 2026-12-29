@@ -1,4 +1,4 @@
-package io.github.sanjaysfar.apivision;
+package io.github.apivisionlib.apivision;
 
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;

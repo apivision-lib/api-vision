@@ -1,6 +1,3 @@
-apply plugin: 'java-library'
-apply plugin: 'maven-publish'
-
 dependencies {
     // Spec generation only: springdoc's Swagger UI is deliberately not included.
     api 'org.springdoc:springdoc-openapi-starter-webmvc-api:3.3.1'
@@ -18,16 +15,4 @@ dependencies {
     testImplementation 'org.springframework.boot:spring-boot-starter-graphql'
     testImplementation 'org.springframework.boot:spring-boot-starter-webservices'
     testImplementation 'wsdl4j:wsdl4j'
-}
-
-// For ./gradlew publishToMavenLocal
-publishing {
-    publications {
-        jar(MavenPublication) {
-            from components.java
-            versionMapping {
-                allVariants { fromResolutionResult() }
-            }
-        }
-    }
 }

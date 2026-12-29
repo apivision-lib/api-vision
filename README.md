@@ -35,7 +35,7 @@ or who want to work with their APIs and not only read about them.
 API Vision is **not on Maven Central yet**, so install it into your local Maven repository first:
 
 ```bash
-git clone https://github.com/sanjay-s-far/api-vision.git
+git clone https://github.com/apivision-lib/api-vision.git
 cd api-vision
 ./gradlew :apivision:publishToMavenLocal :apivision-boot3:publishToMavenLocal
 ```
@@ -56,8 +56,8 @@ repositories {
 }
 
 dependencies {
-    implementation 'io.github.sanjay-s-far:apivision:0.1.0-SNAPSHOT'          // Spring Boot 4
-    // implementation 'io.github.sanjay-s-far:apivision-boot3:0.1.0-SNAPSHOT' // Spring Boot 3
+    implementation 'io.github.apivision-lib:apivision:0.1.0'          // Spring Boot 4
+    // implementation 'io.github.apivision-lib:apivision-boot3:0.1.0' // Spring Boot 3
 }
 ```
 
@@ -65,9 +65,9 @@ dependencies {
 
 ```xml
 <dependency>
-    <groupId>io.github.sanjay-s-far</groupId>
+    <groupId>io.github.apivision-lib</groupId>
     <artifactId>apivision</artifactId> <!-- apivision-boot3 for Spring Boot 3 -->
-    <version>0.1.0-SNAPSHOT</version>
+    <version>0.1.0</version>
 </dependency>
 ```
 
@@ -121,7 +121,7 @@ Swagger UI or a little less. It is not a speed upgrade.
 
 Measured on one laptop (Apple M5) with the load generator on the same machine, so read these as comparisons, not
 capacity figures. The test apps, scripts and raw results are not part of the current code; they are kept in
-[an earlier commit](https://github.com/sanjay-s-far/api-vision/blob/e291b49/BENCHMARK.md).
+[an earlier commit](https://github.com/apivision-lib/api-vision/blob/e291b49/BENCHMARK.md).
 
 ## Features
 
@@ -173,6 +173,17 @@ apivision/          the library and its tests
 apivision-boot3/    the same sources built for Spring Boot 3
 docs/               images used by this page
 ```
+
+## Releasing
+
+With a GPG key set as `signing.gnupg.keyName` in `~/.gradle/gradle.properties`:
+
+```bash
+./gradlew clean test centralBundle
+```
+
+Upload `build/central-bundle.zip` at [central.sonatype.com](https://central.sonatype.com/publishing) under
+**Publish Component**. A released version cannot be changed or removed, so raise the version for the next one.
 
 ## Tests
 

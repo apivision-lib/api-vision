@@ -1,7 +1,4 @@
 // API Vision for Spring Boot 3 and Java 17: the sources of ../apivision, built against the Boot 3 line.
-apply plugin: 'java-library'
-apply plugin: 'maven-publish'
-
 sourceSets {
     main {
         java.srcDirs = ['../apivision/src/main/java']
@@ -21,15 +18,4 @@ dependencies {
     testImplementation 'org.springframework.boot:spring-boot-starter-graphql'
     testImplementation 'org.springframework.boot:spring-boot-starter-web-services'
     testImplementation 'wsdl4j:wsdl4j'
-}
-
-publishing {
-    publications {
-        jar(MavenPublication) {
-            from components.java
-            versionMapping {
-                allVariants { fromResolutionResult() }
-            }
-        }
-    }
 }
